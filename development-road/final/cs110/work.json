@@ -20,7 +20,7 @@
     "ai": "chatGPT, Claude",
     "aiVerify": "I will tests every bit of code it lends me.",
     "notes": "I know visual scriptive coding, and thanks to professor Stalbert's class,i know C#",
-    "plan": "",
+    "plan": "I chose to build Rhythm Star in Unity because I wanted to take the space shooter Gradius and make timing part of how you shoot. I decided to start with one enemy and one beat so I can test if the timing feels right. Once that works, I’ll build the 12-beat first wave, add two missions based on the player’s score, and save the mission they unlock.",
     "availability": "",
     "service": "",
     "supportMode": "closed",
@@ -111,9 +111,9 @@
     "huddle": {
       "stage": 2,
       "returned": true,
-      "goal": "",
-      "personal": "",
-      "questions": ""
+      "goal": "A working Unity scene where the player presses Space or Enter as one enemy reaches the firing line on the beat. A timed shot destroys the enemy and shows Hit. If the enemy gets through, the screen shows Miss.",
+      "personal": "I’ll build the first playable scene and test what happens when I press too early, on time, or too late. I understand the order as getting the rhythm mechanic working first, then adding the mission branches and saving.",
+      "questions": "One question I still have is how wide the timing window should be so the game feels fair and is easier to play with the assist turned on."
     },
     "evidence": {},
     "dailyDraft": {
