@@ -26,8 +26,86 @@
     "supportMode": "closed",
     "role": "Developer",
     "board": {
-      "nodes": [],
-      "edges": [],
+      "nodes": [
+        {
+          "id": "c7706b1d-3c9e-41c6-b894-df5e643e0f02",
+          "kind": "box",
+          "x": 20,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Goal: working project",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "fab60f9a-ada2-4647-b4d4-bb39ce686d24",
+          "kind": "box",
+          "x": 210,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Inputs: code + assets",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "02e181d0-5fad-486f-a664-f50958db2426",
+          "kind": "box",
+          "x": 400,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Build: core interaction",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "54db86cf-a260-4509-8bcf-035d97ab6f07",
+          "kind": "box",
+          "x": 590,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Test: expected behavior",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "6eabe2f9-d944-4d38-81e6-3afea50c35cf",
+          "kind": "box",
+          "x": 780,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Deliver: source + evidence",
+          "owner": "",
+          "due": "",
+          "description": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "c7706b1d-3c9e-41c6-b894-df5e643e0f02",
+          "to": "fab60f9a-ada2-4647-b4d4-bb39ce686d24"
+        },
+        {
+          "from": "fab60f9a-ada2-4647-b4d4-bb39ce686d24",
+          "to": "02e181d0-5fad-486f-a664-f50958db2426"
+        },
+        {
+          "from": "02e181d0-5fad-486f-a664-f50958db2426",
+          "to": "54db86cf-a260-4509-8bcf-035d97ab6f07"
+        },
+        {
+          "from": "54db86cf-a260-4509-8bcf-035d97ab6f07",
+          "to": "6eabe2f9-d944-4d38-81e6-3afea50c35cf"
+        }
+      ],
       "strokes": []
     },
     "huddle": {
