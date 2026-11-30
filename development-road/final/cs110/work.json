@@ -36,7 +36,7 @@
           "h": 70,
           "text": "Goal:Build a Unity rhythm shooter inspired by an SNES space shooter: Gradius. The player times shots to the beat to defend a space station.",
           "owner": "Rodolfo Sierra-Trujillo",
-          "due": "",
+          "due": "2026-12-18T03:05",
           "description": ""
         },
         {
@@ -47,8 +47,8 @@
           "w": 150,
           "h": 70,
           "text": "Inputs: code + assets",
-          "owner": "",
-          "due": "",
+          "owner": "Rodolfo Sierra-Trujillo",
+          "due": "2026-12-18T03:05",
           "description": ""
         },
         {
@@ -58,9 +58,9 @@
           "y": 170,
           "w": 150,
           "h": 70,
-          "text": "Build: core interaction",
-          "owner": "",
-          "due": "",
+          "text": "Build: Start with one enemy and one firing line, then build a 12-beat wave. Support Space and Enter, show Hit or Miss on screen, and offer a wider timing window. Keep timing, interface, missions, and saving in separate scripts.",
+          "owner": "Rodolfo Sierra-Trujillo",
+          "due": "2026-12-18T03:05",
           "description": ""
         },
         {
@@ -109,7 +109,7 @@
       "strokes": []
     },
     "huddle": {
-      "stage": 1,
+      "stage": 2,
       "returned": true,
       "goal": "",
       "personal": "",
