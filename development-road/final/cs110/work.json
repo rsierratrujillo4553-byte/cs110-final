@@ -119,7 +119,7 @@
     "dailyDraft": {
       "meeting": "CS110-2026-12-17",
       "worked": "Today, I finished the Awayzo Podcast by organizing all six interviews, completing my CS 110 reflection report, and documenting who qualifies for extra credit. I also updated my GitHub README, project plan, and whiteboard to reflect the change from Rhythm Star to the Awayzo Podcast.",
-      "next": "",
+      "next": "I will review my final document and GitHub repository to make sure everything is complete before submitting my final project to Canvas.",
       "blocker": "",
       "evidence": ""
     },
@@ -167,20 +167,69 @@
         "title": "Complete the Awayzo Podcast and CS 110 reflection report.",
         "owner": "Rodolfo Sierra-Trujillo",
         "due": "2026-12-18T03:05",
-        "done": false,
-        "result": "",
+        "done": true,
+        "result": "Everything Works!",
         "description": "Complete all six podcast interviews, clean up and organize the transcripts while preserving the comedy, write a personal reflection on what I learned throughout CS 110, document extra-credit participation, and upload the final report and README to GitHub.",
         "nodeId": "",
         "dependsOn": []
       }
     ],
-    "dailyNotes": []
+    "dailyNotes": [
+      {
+        "date": "2026-12-17",
+        "revision": 1,
+        "worked": "Today, I finished the Awayzo Podcast by organizing all six interviews, completing my CS 110 reflection report, and documenting who qualifies for extra credit. I also updated my GitHub README, project plan, and whiteboard to reflect the change from Rhythm Star to the Awayzo Podcast.",
+        "next": "I will review my final document and GitHub repository to make sure everything is complete before submitting my final project to Canvas.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Complete the Awayzo Podcast and CS 110 reflection report.",
+            "due": "2026-12-18T03:05",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "revision": 2,
+        "worked": "Today, I finished the Awayzo Podcast by organizing all six interviews, completing my CS 110 reflection report, and documenting who qualifies for extra credit. I also updated my GitHub README, project plan, and whiteboard to reflect the change from Rhythm Star to the Awayzo Podcast.",
+        "next": "I will review my final document and GitHub repository to make sure everything is complete before submitting my final project to Canvas.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Complete the Awayzo Podcast and CS 110 reflection report.",
+            "due": "2026-12-18T03:05",
+            "done": true,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "revision": 3,
+        "worked": "Today, I finished the Awayzo Podcast by organizing all six interviews, completing my CS 110 reflection report, and documenting who qualifies for extra credit. I also updated my GitHub README, project plan, and whiteboard to reflect the change from Rhythm Star to the Awayzo Podcast.",
+        "next": "I will review my final document and GitHub repository to make sure everything is complete before submitting my final project to Canvas.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Complete the Awayzo Podcast and CS 110 reflection report.",
+            "due": "2026-12-18T03:05",
+            "done": true,
+            "result": "Everything Works!"
+          }
+        ]
+      }
+    ]
   },
   "team": {
     "name": "starfighter",
     "mode": "solo",
     "project": "Rhythm Star",
-    "projectRepo": "",
+    "projectRepo": "https://github.com/rsierratrujillo4553-byte/cs110-final",
     "members": [
       {
         "name": "Rodolfo Sierra-Trujillo",
@@ -280,8 +329,8 @@
         "title": "Complete the Awayzo Podcast and CS 110 reflection report.",
         "owner": "Rodolfo Sierra-Trujillo",
         "due": "2026-12-18T03:05",
-        "done": false,
-        "result": "",
+        "done": true,
+        "result": "Everything Works!",
         "description": "Complete all six podcast interviews, clean up and organize the transcripts while preserving the comedy, write a personal reflection on what I learned throughout CS 110, document extra-credit participation, and upload the final report and README to GitHub.",
         "nodeId": "",
         "dependsOn": []
