@@ -20,7 +20,7 @@
     "ai": "chatGPT, Claude",
     "aiVerify": "I will tests every bit of code it lends me.",
     "notes": "I know visual scriptive coding, and thanks to professor Stalbert's class,i know C#",
-    "plan": "I chose to build Rhythm Star in Unity because I wanted to take the space shooter Gradius and make timing part of how you shoot. I decided to start with one enemy and one beat so I can test if the timing feels right. Once that works, I’ll build the 12-beat first wave, add two missions based on the player’s score, and save the mission they unlock.",
+    "plan": "I originally planned to develop Rhythm Star in Unity, but I decided to change my final project into the Awayzo Podcast. I wanted to explore how my classmates approached their projects and how their mindsets changed throughout the course. I decided to incorporate comedy and sarcasm to make the interviews entertaining while still discussing meaningful topics.",
     "availability": "",
     "service": "",
     "supportMode": "closed",
@@ -112,8 +112,8 @@
       "stage": 2,
       "returned": true,
       "goal": "Create the Awayzo Podcast, consisting of six interviews with CS 110 students discussing their final projects, experiences throughout the course, and perspectives on AI. The final result will include the interview transcripts and a personal reflection report.",
-      "personal": "I’ll build the first playable scene and test what happens when I press too early, on time, or too late. I understand the order as getting the rhythm mechanic working first, then adding the mission branches and saving.",
-      "questions": "One question I still have is how wide the timing window should be so the game feels fair and is easier to play with the assist turned on."
+      "personal": "I conducted the interviews, prepared questions, organized the episodes, and wrote a reflection based on what I learned throughout CS 110. I used ChatGPT to clean up the transcripts while preserving the original conversations and comedy, including adapting Genavive's written responses into an interview format.",
+      "questions": "One challenge is maintaining a balance between comedy and meaningful discussion. I will review the transcripts to make sure the participants' responses are accurately represented, the document is organized, and the final report reflects what I learned throughout the course."
     },
     "evidence": {},
     "dailyDraft": {
