@@ -58,7 +58,7 @@
           "y": 170,
           "w": 150,
           "h": 70,
-          "text": "Build:Conduct interviews, clean up transcripts, organize six episodes, and write my reflection.",
+          "text": "Build: Conduct interviews, clean up transcripts, organize six episodes, and write my reflection.",
           "owner": "Rodolfo Sierra-Trujillo",
           "due": "2026-12-18T03:05",
           "description": ""
@@ -70,9 +70,9 @@
           "y": 170,
           "w": 150,
           "h": 70,
-          "text": "Test: expected behavior",
-          "owner": "",
-          "due": "",
+          "text": "Test: Review accuracy, readability, comedy, formatting, and extra-credit eligibility.",
+          "owner": "Rodolfo Sierra-Trujillo",
+          "due": "2026-12-26T03:05",
           "description": ""
         },
         {
@@ -82,8 +82,8 @@
           "y": 170,
           "w": 150,
           "h": 70,
-          "text": "Deliver: source + evidence",
-          "owner": "",
+          "text": "Deliver: Upload the completed Word document and README to GitHub.",
+          "owner": "Rodolfo Sierra-Trujillo",
           "due": "",
           "description": ""
         }
