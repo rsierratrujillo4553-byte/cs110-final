@@ -164,12 +164,12 @@
     "tasks": [
       {
         "id": "95d7864e-6644-47ee-b598-f5c382dd64da",
-        "title": "build everything",
+        "title": "Complete the Awayzo Podcast and CS 110 reflection report.",
         "owner": "Rodolfo Sierra-Trujillo",
         "due": "2026-12-18T03:05",
         "done": false,
         "result": "",
-        "description": "Everything",
+        "description": "Complete all six podcast interviews, clean up and organize the transcripts while preserving the comedy, write a personal reflection on what I learned throughout CS 110, document extra-credit participation, and upload the final report and README to GitHub.",
         "nodeId": "",
         "dependsOn": []
       }
