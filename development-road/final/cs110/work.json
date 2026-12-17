@@ -117,9 +117,9 @@
     },
     "evidence": {},
     "dailyDraft": {
-      "meeting": "CS110-2026-12-17",
-      "worked": "Today, I finished the Awayzo Podcast by organizing all six interviews, completing my CS 110 reflection report, and documenting who qualifies for extra credit. I also updated my GitHub README, project plan, and whiteboard to reflect the change from Rhythm Star to the Awayzo Podcast.",
-      "next": "I will review my final document and GitHub repository to make sure everything is complete before submitting my final project to Canvas.",
+      "meeting": "CS110-2026-12-15",
+      "worked": "I added my interview with Jesse from Team DUFF, bringing the Awayzo Podcast to four episodes. I also corrected names, fixed dialogue and formatting errors, preserved the comedy, and updated my CS 110 reflection report.",
+      "next": "I will complete the remaining interviews, add them to the final document, and update my reflection based on their responses.",
       "blocker": "",
       "evidence": ""
     },
@@ -212,6 +212,118 @@
         "revision": 3,
         "worked": "Today, I finished the Awayzo Podcast by organizing all six interviews, completing my CS 110 reflection report, and documenting who qualifies for extra credit. I also updated my GitHub README, project plan, and whiteboard to reflect the change from Rhythm Star to the Awayzo Podcast.",
         "next": "I will review my final document and GitHub repository to make sure everything is complete before submitting my final project to Canvas.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Complete the Awayzo Podcast and CS 110 reflection report.",
+            "due": "2026-12-18T03:05",
+            "done": true,
+            "result": "Everything Works!"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-17",
+        "revision": 1,
+        "worked": "I worked on planning my CS 110 final project. I wanted to build upon a space shooter and develop a rhythm-based game in Unity using C#.",
+        "next": "I will begin developing the first playable scene in Unity and work on implementing the rhythm-based shooting mechanic.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Complete the Awayzo Podcast and CS 110 reflection report.",
+            "due": "2026-12-18T03:05",
+            "done": true,
+            "result": "Everything Works!"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-19",
+        "revision": 1,
+        "worked": "I focused on developing the idea for Rhythm Star, my Unity rhythm-based space shooter. My main focus was figuring out how enemy movement, player input, and beat timing would work together.",
+        "next": "I will work on implementing the shooting mechanic and testing whether the game correctly registers hits and misses based on the player's timing.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Complete the Awayzo Podcast and CS 110 reflection report.",
+            "due": "2026-12-18T03:05",
+            "done": true,
+            "result": "Everything Works!"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "revision": 1,
+        "worked": "I worked on the mission system for Rhythm Star. I successfully tested the 12-enemy wave, mission name display, Continue button, and mission objectives. I also began working on the Emergency Repairs mission.",
+        "next": "I will test the Emergency Repairs mission to make sure the beat timer restarts correctly, the target registers a successful hit, and the mission displays the correct completion message.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Complete the Awayzo Podcast and CS 110 reflection report.",
+            "due": "2026-12-18T03:05",
+            "done": true,
+            "result": "Everything Works!"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "revision": 1,
+        "worked": "I began working on the Awayzo Podcast and conducted my first interview with Andy Jimenez from Human Systems Check. We discussed his team's final project, teamwork, AI, and what he learned throughout CS 110. I also worked on cleaning up the transcript while preserving the comedy.",
+        "next": "I will interview more classmates, organize their transcripts into separate episodes, and begin gathering information for my final course reflection.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Complete the Awayzo Podcast and CS 110 reflection report.",
+            "due": "2026-12-18T03:05",
+            "done": true,
+            "result": "Everything Works!"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "revision": 1,
+        "worked": "I continued working on the Awayzo Podcast, focusing on gathering interview responses and organizing the information I wanted to include in my final reflection.",
+        "next": "I will continue interviewing my classmates, clean up their transcripts, and combine the episodes into one document.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Complete the Awayzo Podcast and CS 110 reflection report.",
+            "due": "2026-12-18T03:05",
+            "done": true,
+            "result": "Everything Works!"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "revision": 1,
+        "worked": "I combined my interviews with Andy Jimenez and Lexxie Ayala into a Word document for the Awayzo Podcast. I also worked on my CS 110 reflection report, discussing what I learned about creativity, teamwork, AI, and game development.",
+        "next": "I will conduct additional interviews, add them to the document, and continue expanding my course reflection based on my classmates' responses.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Complete the Awayzo Podcast and CS 110 reflection report.",
+            "due": "2026-12-18T03:05",
+            "done": true,
+            "result": "Everything Works!"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "revision": 1,
+        "worked": "I added my interview with Jesse from Team DUFF, bringing the Awayzo Podcast to four episodes. I also corrected names, fixed dialogue and formatting errors, preserved the comedy, and updated my CS 110 reflection report.",
+        "next": "I will complete the remaining interviews, add them to the final document, and update my reflection based on their responses.",
         "blocker": "",
         "evidence": "",
         "tasks": [
