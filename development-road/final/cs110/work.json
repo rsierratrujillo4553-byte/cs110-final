@@ -72,7 +72,7 @@
           "h": 70,
           "text": "Test: Review accuracy, readability, comedy, formatting, and extra-credit eligibility.",
           "owner": "Rodolfo Sierra-Trujillo",
-          "due": "2026-12-26T03:05",
+          "due": "2026-12-18T03:05",
           "description": ""
         },
         {
@@ -84,7 +84,7 @@
           "h": 70,
           "text": "Deliver: Upload the completed Word document and README to GitHub.",
           "owner": "Rodolfo Sierra-Trujillo",
-          "due": "",
+          "due": "2026-12-18T03:05",
           "description": ""
         }
       ],
@@ -109,7 +109,7 @@
       "strokes": []
     },
     "huddle": {
-      "stage": 1,
+      "stage": 2,
       "returned": true,
       "goal": "Create the Awayzo Podcast, consisting of six interviews with CS 110 students discussing their final projects, experiences throughout the course, and perspectives on AI. The final result will include the interview transcripts and a personal reflection report.",
       "personal": "I conducted the interviews, prepared questions, organized the episodes, and wrote a reflection based on what I learned throughout CS 110. I used ChatGPT to clean up the transcripts while preserving the original conversations and comedy, including adapting Genavive's written responses into an interview format.",
@@ -200,7 +200,7 @@
           "y": 170,
           "w": 150,
           "h": 70,
-          "text": "Goal:Build a Unity rhythm shooter inspired by an SNES space shooter: Gradius. The player times shots to the beat to defend a space station.",
+          "text": "Goal: Create the Awayzo Podcast and CS 110 reflection report.",
           "owner": "Rodolfo Sierra-Trujillo",
           "due": "2026-12-18T03:05",
           "description": ""
@@ -212,7 +212,7 @@
           "y": 170,
           "w": 150,
           "h": 70,
-          "text": "Inputs: code + assets",
+          "text": "Inputs: Interview questions, student responses, recordings, and course knowledge.",
           "owner": "Rodolfo Sierra-Trujillo",
           "due": "2026-12-18T03:05",
           "description": ""
@@ -224,7 +224,7 @@
           "y": 170,
           "w": 150,
           "h": 70,
-          "text": "Build: Start with one enemy and one firing line, then build a 12-beat wave. Support Space and Enter, show Hit or Miss on screen, and offer a wider timing window. Keep timing, interface, missions, and saving in separate scripts.",
+          "text": "Build: Conduct interviews, clean up transcripts, organize six episodes, and write my reflection.",
           "owner": "Rodolfo Sierra-Trujillo",
           "due": "2026-12-18T03:05",
           "description": ""
@@ -236,9 +236,9 @@
           "y": 170,
           "w": 150,
           "h": 70,
-          "text": "Test: expected behavior",
-          "owner": "",
-          "due": "",
+          "text": "Test: Review accuracy, readability, comedy, formatting, and extra-credit eligibility.",
+          "owner": "Rodolfo Sierra-Trujillo",
+          "due": "2026-12-18T03:05",
           "description": ""
         },
         {
@@ -248,9 +248,9 @@
           "y": 170,
           "w": 150,
           "h": 70,
-          "text": "Deliver: source + evidence",
-          "owner": "",
-          "due": "",
+          "text": "Deliver: Upload the completed Word document and README to GitHub.",
+          "owner": "Rodolfo Sierra-Trujillo",
+          "due": "2026-12-18T03:05",
           "description": ""
         }
       ],
